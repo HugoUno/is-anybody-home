@@ -4,13 +4,15 @@
 
 ![半夜，門縫有光，光裡有 2 個影子。手機通知：3F-2，不好意思，有人在家嗎？](assets/img/cover.jpg)
 
-恐怖遊戲，大約 6 分鐘，在瀏覽器執行，不用下載。有中文和英文。你躺在床上滑手機，隔壁鄰居在群組裡傳了 1 則訊息。故事和人物都是虛構的。
+**半夜有人叫你的名字，不要回應。**
 
-A horror game of about 6 minutes, in the browser, in Chinese and English. You are in bed with your phone. The neighbor from 3F-2 sends one message to the building group. Ages 15 and up: darkness, sudden sounds, someone coming very close, and a story about a death. The first page has a gentle mode, a mode with less flashing and motion, and full content notes (spoilers).
+恐怖遊戲，大約 6 分鐘，在瀏覽器執行，不用下載。有中文和英文。你躺在床上滑手機，隔壁鄰居在群組裡叫了你的名字。故事和人物都是虛構的。
+
+A horror game of about 6 minutes, in the browser, in Chinese and English. You are in bed with your phone. The neighbor from 3F-2 calls your name in the building group. If someone calls your name at night, don’t answer. Ages 15 and up: darkness, sudden loud sounds, a face very close, and a story about a death. The first page has a gentle mode, a mode with less flashing and motion, and full content notes (spoilers).
 
 建議用手機玩，戴耳機，關燈。電腦也可以玩。
 
-**警告：** 建議 15 歲以上再玩。有黑暗、突然的聲音、靠得很近的人，以及和死亡有關的劇情。遊戲的第一頁有「膽小模式」、「降低閃光和晃動」和完整提醒（會爆雷）。
+**警告：** 建議 15 歲以上再玩。有黑暗、突然的巨響、突然靠近的臉，以及和死亡有關的劇情。遊戲的第一頁有「膽小模式」、「降低閃光和晃動」和完整提醒（會爆雷）。
 
 圖片和人聲由 AI 產生（Google Gemini）。其他音效由程式合成。
 
